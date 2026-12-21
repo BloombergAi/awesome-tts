@@ -129,6 +129,7 @@
 | **腾讯云语音** | Tencent | TTS service | https://cloud.tencent.com/product/tts |
 | **思必驰** | AISpeech | Domain-specific | https://www.aispeech.com |
 | **云知声** | Unisound | AI voices | https://www.unisound.com |
+| **Fish Audio API via Ace Data Cloud** | Ace Data Cloud | Text-to-speech and lookup of asynchronous audio results | [Official API docs](https://docs.acedata.cloud/en/mcp/fish) |
 
 ### Research Models (Not Fully Open Source)
 
